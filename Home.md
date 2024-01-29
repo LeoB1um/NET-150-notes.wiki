@@ -7,6 +7,6 @@
 Hosts to the right, Subnets to the left of the imaginary line.
 ## Journals
 [[Lab 2‐1: Intro to Packet Tracer]]
-[LAB 2-1: Intro to Packet Tracer](https://github.com/LeoB1um/NET-150-notes/wiki/Lab-2%E2%80%901:-Intro-to-packet-tracer)
+
 
 
