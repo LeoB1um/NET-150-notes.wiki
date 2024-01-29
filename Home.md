@@ -5,7 +5,8 @@
 ![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/0f70e6f2-da84-4c66-b7d0-f42fe81b607c)
 
 Hosts to the right, Subnets to the left of the imaginary line.
-## Course Journals
-will be changed later if needed idk what im going to do yet
-"""
+## Journals
+[[L
+[LAB 2-1: Intro to Packet Tracer](https://github.com/LeoB1um/NET-150-notes/wiki/Lab-2%E2%80%901:-Intro-to-packet-tracer)
+
 
