@@ -9,9 +9,9 @@ This command is used to speak to one specific node on a network given you know i
 
 ## **Issues**
 
-The first issue I encountered was installing the actual program on my computer. The link that I was originally attempting to use was dead and giving me a null file. The solution was just doing a bit of digging and eventually finding a working link for a Windows installation. \
+The first issue I encountered was installing the actual program on my computer. The link that I was originally attempting to use was dead and giving me a null file. The solution was just doing a bit of digging and eventually finding a working link for a Windows installation. 
 
-The only other challenge I had was when I was trying to figure out how to access the FastETH 0 on a pc in my network. I was a bit confused on where the config menu was. Eventually, I did end up just clicking on the device by accident. It should be noted that if there is a config for a device it can be found by left-clicking on the device.
+The only other challenge I had was when I was trying to figure out how to access the FastETH 0 on a PC in my network. I was a bit confused about where the config menu was. Eventually, I did end up just clicking on the device by accident. It should be noted that if there is a config for a device it can be found by left-clicking on the device.
 
 <sub> I'm gonna go ahead and guess that almost everything has a menu but I'm not sure. </sub> 
 
