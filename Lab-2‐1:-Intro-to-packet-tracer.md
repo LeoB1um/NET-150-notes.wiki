@@ -30,6 +30,6 @@ The only other challenge I had was when I was trying to figure out how to access
 - Click on the node that you want to access the command-line terminal, navigate to the desktop, then find the icon for the command line. 
 
 ![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/a6de2c3a-888e-41ac-bf99-3342d4fb1b7c)
-![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/f5d5bb51-ebc4-415f-8fcd-0470e87f3b4c)
+![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/1a261200-056b-410e-9a74-7a9215c97332)
 
 
