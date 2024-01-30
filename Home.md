@@ -6,8 +6,8 @@
 
 Hosts to the right, Subnets to the left of the imaginary line.
 ## Journals
-[[Lab 2‐1: Intro to Packet Tracer]]
-[[Lab 2‐2: Observing LAN Activity]]
+- [[Lab 2‐1: Intro to Packet Tracer]]
+- [[Lab 2‐2: Observing LAN Activity]]
 
 
 
