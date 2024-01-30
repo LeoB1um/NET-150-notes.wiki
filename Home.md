@@ -5,6 +5,9 @@
 ![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/0f70e6f2-da84-4c66-b7d0-f42fe81b607c)
 > [!TIP]
 > Hosts to the right, Subnets to the left of the imaginary line.
+
+![image](https://github.com/LeoB1um/NET-150-notes/assets/143550009/c015ba35-400a-4cd0-97cc-3b1138226ebe)
+
 ## Journals
 - [[Lab 2‐1: Intro to Packet Tracer]]
 - [[Lab 2‐2: Observing LAN Activity]]
