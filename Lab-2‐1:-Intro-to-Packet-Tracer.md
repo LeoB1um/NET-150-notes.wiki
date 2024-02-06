@@ -3,7 +3,7 @@ This lab was a basic introduction to creating virtual networks using Cisco Packe
 
 ## **Commands**
 
-Ping
+`Ping`
 
 This command is used to speak to one specific node on a network given you know its IP address. The syntax is `ping <IP address>`
 
