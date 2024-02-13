@@ -13,5 +13,6 @@
 - [[Lab 2‐2: Observing LAN Activity]]
 - [[Lab 3‐1: ARP Observation]]
 - [LAB 3-2: Exploring Broadcast Domains](https://github.com/LeoB1um/NET-150-notes/wiki/LAB-3%E2%80%902:-Exploring-Broadcast-Domains)
+- [[Lab 4‐1: Observing ARP in Packet Tracer]]
 
 
