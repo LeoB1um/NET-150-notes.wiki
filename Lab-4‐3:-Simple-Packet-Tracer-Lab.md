@@ -33,7 +33,7 @@ This saves the current information that has been configured in the router, even 
 - THE IMAGES IN THE PHYSICAL TAB ARE INTERACABLE, AAAAAAA.  
 - There are two different types of PCs, regular and wireless. They have the same icon but are on different menus. 
 - There's a fast-forward button to speed up slow connections 
-- There is a power cycle button. This effect can also be achieved with `alt + s`3
+- There is a power cycle button. This effect can also be achieved with `alt + s`
 - There's a cable that will automatically select the best cable and best port for you when you are connecting devices. May help if you have no idea what goes where.
 
 > more to come
