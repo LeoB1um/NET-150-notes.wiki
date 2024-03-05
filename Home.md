@@ -18,3 +18,4 @@
 - [Lab 4-3: Simple Packet Tracer Lab](https://github.com/LeoB1um/NET-150-notes/wiki/Lab-4%E2%80%903:-Simple-Packet-Tracer-Lab)
 - [[Lab 5‐1: Routing Lab]]
 - [[Lab 6‐2: Classful Subnetting]]
+-[[Lab 7.1: VLSM]]
