@@ -4,7 +4,7 @@ This lab was a part 2 to [[Lab 9‐1: Static Routing I]]. This lab makes you use
 
 ## **Commands**
 
-same as 9-1
+same as [lab 9-1](https://github.com/LeoB1um/NET-150-notes/wiki/Lab-9%E2%80%901:-Static-Routing-I)
 
 ## **Issues**
 
