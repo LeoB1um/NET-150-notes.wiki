@@ -21,4 +21,4 @@
 - [[Lab 7.1: VLSM]]
 - [[Lab 9‐1: Static Routing I]]
 - [[Lab 9‐2: Static Routing II]]
-- [[Lab 10-1: RIP(AGAIN)]]
+- [[[mLab 10‐1: RIP(AGAIN)](https://github.com/LeoB1um/NET-150-notes/wiki/mLab-10%E2%80%901:-RIP(AGAIN))]]
