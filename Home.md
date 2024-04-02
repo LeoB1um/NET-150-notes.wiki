@@ -19,3 +19,6 @@
 - [[Lab 5‐1: Routing Lab]]
 - [[Lab 6‐2: Classful Subnetting]]
 - [[Lab 7.1: VLSM]]
+- [[
+- [[
+- [[Lab 10-1: RIP(AGAIN)]]
