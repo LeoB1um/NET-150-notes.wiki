@@ -1,6 +1,6 @@
 ## **What was this lab**
 
-This lab was a more complex version of what we did with [[Lab 6‐2: Classful Subnetting]] but was generally the same. Build a network, subnet the network, and have packets go across a RIP tunnel.
+This lab was a more complex version of what we did with [[Lab 06‐2: Classful Subnetting]] but was generally the same. Build a network, subnet the network, and have packets go across a RIP tunnel.
 
 ## **Commands**
 ### Packet Tracer specific
