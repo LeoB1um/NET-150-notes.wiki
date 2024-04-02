@@ -12,7 +12,7 @@
 - [[Lab 02‐1: Intro to Packet Tracer]]
 - [[Lab 02‐2: Observing LAN Activity]]
 - [[Lab 03‐1: ARP Observation]]
-- [[Lab 03-2: Exploring Broadcast Domains]]
+- [[Lab 03‐2: Exploring Broadcast Domains]]
 - [[Lab 04‐1: Observing ARP in Packet Tracer]]
 - [[Lab 04‐2: Simple Routing Lab]]
 - [[Lab 04-3: Simple Packet Tracer Lab]]
