@@ -1,6 +1,6 @@
 ## **What was this lab**
 
-This lab was a part 2 to [[Lab 9‐1: Static Routing I]]. This lab makes you use what you learned in Lab 9-1 to complete your own static network.
+This lab was a part 2 to [[Lab 09‐1: Static Routing I]]. This lab makes you use what you learned in Lab 9-1 to complete your own static network.
 
 ## **Commands**
 
