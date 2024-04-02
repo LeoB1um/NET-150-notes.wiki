@@ -15,7 +15,7 @@
 - [[Lab 03‐2: Exploring Broadcast Domains]]
 - [[Lab 04‐1: Observing ARP in Packet Tracer]]
 - [[Lab 04‐2: Simple Routing Lab]]
-- [[Lab 04-3: Simple Packet Tracer Lab]]
+- [[Lab 04‐3: Simple Packet Tracer Lab]]
 - [[Lab 05‐1: Routing Lab]]
 - [[Lab 06‐2: Classful Subnetting]]
 - [[Lab 07-1: VLSM]]
