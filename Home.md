@@ -18,7 +18,7 @@
 - [[Lab 04‐3: Simple Packet Tracer Lab]]
 - [[Lab 05‐1: Routing Lab]]
 - [[Lab 06‐2: Classful Subnetting]]
-- [[Lab 07-1: VLSM]]
+- [[Lab 07‐1: VLSM]]
 - [[Lab 09‐1: Static Routing I]]
 - [[Lab 09‐2: Static Routing II]]
 - [[Lab 10‐1: RIP(AGAIN)]]
