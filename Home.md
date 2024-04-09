@@ -22,5 +22,5 @@
 - [[Lab 09‐1: Static Routing I]]
 - [[Lab 09‐2: Static Routing II]]
 - [[Lab 10‐1: RIP(AGAIN)]]
-- [[Lab 11‐2: VLANs I]]
+- [[Lab 11‐1: VLANs I]]
 - [[Lab 11‐2: VLANs II]]
