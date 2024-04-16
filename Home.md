@@ -24,3 +24,4 @@
 - [[Lab 10‐1: RIP(AGAIN)]]
 - [[Lab 11‐1: VLANs I]]
 - [[Lab 11‐2: VLANs II]]
+- [[Lab 12‐2: Building a WLAN]]
