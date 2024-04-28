@@ -13,7 +13,7 @@ I think something got messed up somewhere idk just be careful and read the quest
 12.  Limit 15, shares table periodly, dynamic
 13.  No answer we did it in a lab
 14.  255.255.254.0
-15.  Layer 1 physical, layer 2 data link, layer 3...
+15.  Layer 1: physical, layer 2: data link, layer 3: network, layer 4: transport, layer 5: session, Layer 6: presentation, Layer 7: applicaition
 16.  /16
 17.  No(
 18.  No
