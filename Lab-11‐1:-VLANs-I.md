@@ -47,3 +47,7 @@ The way I did it was by
 4) find the drop down menu that will either say `trunk` or `access` on it
 5) select `Trunk` if not already selected
 6) done
+
+### THING OF NOTE 
+
+The different VLANS should be on different networks. For example, if you have VLAN 10, all the PCs on that VLAN should be on the 192.168.1.0 network. It doesnt matter if they are on different switches. Every system on VLAN 10 should have a 192.168.1.* ip. Default gateways are not required.
